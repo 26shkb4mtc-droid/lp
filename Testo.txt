@@ -1,0 +1,3 @@
+README
+cd ~/DDoS-Ripper
+python3 hulk_v4.py
